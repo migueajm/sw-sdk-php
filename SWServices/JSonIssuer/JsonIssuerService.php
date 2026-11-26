@@ -5,13 +5,13 @@ namespace SWServices\JSonIssuer;
 use SWServices\Services as Services;
 use SWServices\JSonIssuer\JsonIssuerRequest as jsonIssuerRequest;
 
-class JsonEmisionTimbrado extends Services
+class JsonIssuerService extends Services
 {
     public function __construct($params) {
         parent::__construct($params);
     }
     public static function Set($params){
-        return new JsonEmisionTimbrado($params);
+        return new JsonIssuerService($params);
     }
 
     public static function jsonEmisionTimbradoV1($json, $isb64 = false){

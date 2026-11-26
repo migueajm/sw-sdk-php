@@ -4,8 +4,6 @@ namespace SWServices\Helpers;
 
 use SWServices\Services;
 
-require_once 'SWServices/Helpers/ResponseHelper.php';
-require_once __DIR__ . '/CurlHelper.php';
 
 use Exception;
 
